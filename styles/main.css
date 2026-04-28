@@ -1,0 +1,123 @@
+/* DEVELOPER: Mahfuzur Shohid, IS117-002, Spring 2026 */
+
+:root {
+    --green-dark: #2d6a2d;
+    --green-light: #e8f5e9;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    color: #222;
+}
+
+.navbar {
+    background-color: var(--green-dark) !important;
+}
+
+.navbar-brand {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: white !important;
+}
+
+.nav-link {
+    color: rgba(255,255,255,0.85) !important;
+}
+
+.nav-link:hover {
+    color: white !important;
+}
+
+/* Hero - homepage only */
+.hero-section {
+    background: linear-gradient(135deg, #2d6a2d 0%, #4a9e4a 50%, #2d6a2d 100%);
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero-section h1 { font-size: 3em; margin-bottom: 0.5em; }
+.hero-section p { font-size: 1.3em; margin-bottom: 1.5em; }
+
+/* Cards */
+.card {
+    border: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.card:hover { transform: translateY(-4px); }
+.card-title { color: var(--green-dark); font-weight: bold; }
+
+/* Card images */
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.btn-primary {
+    background-color: var(--green-dark);
+    border-color: var(--green-dark);
+}
+
+.btn-primary:hover {
+    background-color: #1e4d1e;
+    border-color: #1e4d1e;
+}
+
+/* Interior page header */
+.page-header {
+    background-color: var(--green-light);
+    border-left: 5px solid var(--green-dark);
+    padding: 1.5em 2em;
+    margin-bottom: 2em;
+}
+
+.page-header h1 { color: var(--green-dark); margin: 0; }
+
+.content-section { padding: 3em 0; }
+
+/* Images responsive */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Footer */
+.site-footer {
+    background-color: var(--green-dark);
+    color: white;
+    padding: 2em 0 1em;
+    margin-top: 3em;
+}
+
+.site-footer a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+}
+
+.site-footer a:hover { color: white; }
+
+/* Contact form */
+.contact-form label {
+    font-weight: bold;
+    color: var(--green-dark);
+}
+
+.form-control:focus {
+    border-color: var(--green-dark);
+    box-shadow: 0 0 0 0.2rem rgba(45,106,45,0.25);
+}
+
+/* Gallery images */
+.gallery-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+@media (max-width: 576px) {
+    .hero-section h1 { font-size: 2em; }
+    .hero-section p { font-size: 1em; }
+}
